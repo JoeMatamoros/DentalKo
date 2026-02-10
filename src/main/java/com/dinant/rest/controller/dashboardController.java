@@ -25,4 +25,9 @@ public class dashboardController {
 	public String getPacientesPage() {
 		return "Pacientes/pacientes";
 	}
+	
+	@GetMapping("/expedientes")
+	public String getExpedientesPage() {
+		return "Expedientes/expedientes";
+	}
 }
